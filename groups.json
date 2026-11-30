@@ -900,5 +900,14 @@
     "slack_channel_name": "#seatsfarm-op-supplier-kh-memot-tboung-khmum-pepper_mac",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "41a1b2c7-1531-40e2-9d91-0ded6f7d26cc",
+    "telegram_group_id": -1003060572924,
+    "telegram_group_name": "IM & PISA (Repacking Items)",
+    "slack_channel_id": "C06K5TH9RRN",
+    "slack_channel_name": "#seats-dept-food-process_general",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
