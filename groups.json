@@ -909,5 +909,14 @@
     "slack_channel_name": "#seats-dept-food-process_general",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "2e16287c-485a-4dca-b6f6-2d69dac66b46",
+    "telegram_group_id": -1006007876776,
+    "telegram_group_name": "S.E.A.T.S Delivery",
+    "slack_channel_id": "CMEA910BS",
+    "slack_channel_name": "#loka-op_operation_control",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
