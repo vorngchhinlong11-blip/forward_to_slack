@@ -916,5 +916,14 @@
     "slack_channel_name": "#loka-op_operation_control",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "633e9745-559b-4bdd-b44e-b4219b859c04",
+    "telegram_group_id": -1004482030217,
+    "telegram_group_name": "LOKA <=> Select Store Sora",
+    "slack_channel_id": "C0B5K3XCREW",
+    "slack_channel_name": "#cl-2c-select_store_sora",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
