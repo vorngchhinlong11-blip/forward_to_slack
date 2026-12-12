@@ -925,5 +925,14 @@
     "slack_channel_name": "#cl-2c-select_store_sora",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "1816cc51-6caf-4699-a590-2ca0cf075161",
+    "telegram_group_id": -5414170565,
+    "telegram_group_name": "LOKA & Mr. Mab Catering",
+    "slack_channel_id": "C0CQ3UG9SE6",
+    "slack_channel_name": "#cl-2b-yooksiri_premium_koreanbbq",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
