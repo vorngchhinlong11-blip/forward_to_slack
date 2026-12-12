@@ -943,5 +943,14 @@
     "slack_channel_name": "#cl-2b-thalias",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "25a09528-3ec6-4f74-8577-e0e5414b8986",
+    "telegram_group_id": -1004386848336,
+    "telegram_group_name": "Umai <=> LOKA",
+    "slack_channel_id": "C0CHN0UJG5U",
+    "slack_channel_name": "#cl-2b-umai_grill_yakitory_chill",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
