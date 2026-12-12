@@ -934,5 +934,14 @@
     "slack_channel_name": "#cl-2b-yooksiri_premium_koreanbbq",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "c91a6eff-d493-4f4a-9dd6-1c8bde13e2b1",
+    "telegram_group_id": -4035925487,
+    "telegram_group_name": "LOKA & Topaz",
+    "slack_channel_id": "C070Y979VQB",
+    "slack_channel_name": "#cl-2b-thalias",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
