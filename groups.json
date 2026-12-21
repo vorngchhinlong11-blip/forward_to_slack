@@ -952,5 +952,14 @@
     "slack_channel_name": "#cl-2b-umai_grill_yakitory_chill",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "0bc6a9aa-68a5-4d60-ac24-12d681fc4bd6",
+    "telegram_group_id": -1005728023034,
+    "telegram_group_name": "SEATS Inc x MAWSIM",
+    "slack_channel_id": "C0875QLGXND",
+    "slack_channel_name": "#seatsfarm-op-supplier-kh-unwaspa_mawsim",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
