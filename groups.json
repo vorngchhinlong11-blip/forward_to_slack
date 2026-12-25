@@ -979,5 +979,14 @@
     "slack_channel_name": "#seatsfarm-op-supplier-kh-seats-farm_kpt",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "1052658a-c225-4ef6-8250-0593e6d70a5f",
+    "telegram_group_id": -1002387432634,
+    "telegram_group_name": "Phsar Ichiba by S.E.A.T.S Farm",
+    "slack_channel_id": "C084WDGKHA4",
+    "slack_channel_name": "#phsar-ichiba-general",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
