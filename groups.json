@@ -997,5 +997,14 @@
     "slack_channel_name": "#seatsfarm-op-supplier-kh-pacific_bio_canaan_farm",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "27a9c1d0-6bbc-43c6-9907-a1e709aec4b2",
+    "telegram_group_id": -892394880,
+    "telegram_group_name": "Farmex <=> SEATS Farm",
+    "slack_channel_id": "C073SER978X",
+    "slack_channel_name": "#seatsfarm-op-supplier-kh_farmex",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
