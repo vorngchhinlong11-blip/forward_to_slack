@@ -1024,5 +1024,14 @@
     "slack_channel_name": "#seatsfarm-op-supplier-kh-yamatoya_tofu",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "17f9175a-f0fb-4d0c-9bf8-bb32665400d8",
+    "telegram_group_id": -5513331127,
+    "telegram_group_name": "Ayaka X LoKa",
+    "slack_channel_id": "C0CTZLNDLA3",
+    "slack_channel_name": "#cl-2b-ayaka",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
