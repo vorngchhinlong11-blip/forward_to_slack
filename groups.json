@@ -1006,5 +1006,14 @@
     "slack_channel_name": "#seatsfarm-op-supplier-kh_farmex",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "e5b786f3-6ca3-4d52-9854-eb17b287621c",
+    "telegram_group_id": -5082093291,
+    "telegram_group_name": "Cambodia Tea Time - S.E.A.T.S Inc.",
+    "slack_channel_id": "C082ZD4093R",
+    "slack_channel_name": "#seatsfarm-op-supplier-kh-cambodia-tea_time",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
