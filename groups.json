@@ -1015,5 +1015,14 @@
     "slack_channel_name": "#seatsfarm-op-supplier-kh-cambodia-tea_time",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "df4710fe-5a86-4f20-b1e5-73e4004f8e41",
+    "telegram_group_id": -1006068360368,
+    "telegram_group_name": "Yamatoya tofu- SEATS Farm",
+    "slack_channel_id": "C083SL8RLNM",
+    "slack_channel_name": "#seatsfarm-op-supplier-kh-yamatoya_tofu",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
