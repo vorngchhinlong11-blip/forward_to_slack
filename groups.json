@@ -988,5 +988,14 @@
     "slack_channel_name": "#phsar-ichiba-general",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "d31da9d4-fea7-4965-91d3-b3511a5f0b25",
+    "telegram_group_id": -1004389023671,
+    "telegram_group_name": "PBC farm-Seats Farm",
+    "slack_channel_id": "C0BRZMLKP8Q",
+    "slack_channel_name": "#seatsfarm-op-supplier-kh-pacific_bio_canaan_farm",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
