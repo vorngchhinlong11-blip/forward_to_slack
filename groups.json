@@ -961,5 +961,14 @@
     "slack_channel_name": "#seatsfarm-op-supplier-kh-unwaspa_mawsim",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "5a9a5e7e-6663-4ed5-a764-c7e625963e83",
+    "telegram_group_id": -1002680919907,
+    "telegram_group_name": "S.E.A.T.S Farm (KPT) - PP",
+    "slack_channel_id": "C0BMNJV1SLU",
+    "slack_channel_name": "#seatsfarm-op-supplier-kh-seats-farm_kpt",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
