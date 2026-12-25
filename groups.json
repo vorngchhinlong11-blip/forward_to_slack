@@ -970,5 +970,14 @@
     "slack_channel_name": "#seatsfarm-op-supplier-kh-seats-farm_kpt",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "d90a2b7e-4f43-4966-86e8-39a27251ea75",
+    "telegram_group_id": -902074449,
+    "telegram_group_name": "S.E.A.T.S Farm development (KPT & KPS)",
+    "slack_channel_id": "C0BMNJV1SLU",
+    "slack_channel_name": "#seatsfarm-op-supplier-kh-seats-farm_kpt",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
