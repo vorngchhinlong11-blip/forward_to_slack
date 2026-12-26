@@ -1042,5 +1042,14 @@
     "slack_channel_name": "#cl-2b-oyakata",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "e35a9965-eafa-4f00-8097-a99a9b01d7e1",
+    "telegram_group_id": -1005910858678,
+    "telegram_group_name": "[new] Japan Garden (Maruichi Udon) - Phsar Ichiba",
+    "slack_channel_id": "C08J4LXT8SH",
+    "slack_channel_name": "#cl-2b-udon-bar-maruichi294_bkk",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
