@@ -1033,5 +1033,14 @@
     "slack_channel_name": "#cl-2b-ayaka",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "b33eed57-c63c-4ce1-85f0-d6808941bc4a",
+    "telegram_group_id": -1005868849712,
+    "telegram_group_name": "[new] Oyakata - Phsar Ichiba",
+    "slack_channel_id": "C06LZTXNMN3",
+    "slack_channel_name": "#cl-2b-oyakata",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
