@@ -1051,5 +1051,14 @@
     "slack_channel_name": "#cl-2b-udon-bar-maruichi294_bkk",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "a3b884fd-8db4-4fd2-80fa-35d30d56f0fb",
+    "telegram_group_id": -1005840934923,
+    "telegram_group_name": "Agri Team Leave Request",
+    "slack_channel_id": "C02S5GVB5S8",
+    "slack_channel_name": "#seatsfarm-attendance",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
