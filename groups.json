@@ -1060,5 +1060,14 @@
     "slack_channel_name": "#seatsfarm-attendance",
     "thread_mode": "daily",
     "enabled": true
+  },
+  {
+    "id": "b6cd9ca8-977f-43ff-9b22-cdc568ca5577",
+    "telegram_group_id": -5567799713,
+    "telegram_group_name": "BOSBA & FOOD Processing \"Repack Items\"",
+    "slack_channel_id": "C06K5TH9RRN",
+    "slack_channel_name": "#seats-dept-food-process_general",
+    "thread_mode": "daily",
+    "enabled": true
   }
 ]
